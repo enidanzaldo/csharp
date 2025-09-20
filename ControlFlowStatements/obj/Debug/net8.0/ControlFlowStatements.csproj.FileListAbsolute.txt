@@ -1,0 +1,14 @@
+C:\Users\anzal\source\repos\ConsoleApp1\ControlFlowStatements\bin\Debug\net8.0\ControlFlowStatements.exe
+C:\Users\anzal\source\repos\ConsoleApp1\ControlFlowStatements\bin\Debug\net8.0\ControlFlowStatements.deps.json
+C:\Users\anzal\source\repos\ConsoleApp1\ControlFlowStatements\bin\Debug\net8.0\ControlFlowStatements.runtimeconfig.json
+C:\Users\anzal\source\repos\ConsoleApp1\ControlFlowStatements\bin\Debug\net8.0\ControlFlowStatements.dll
+C:\Users\anzal\source\repos\ConsoleApp1\ControlFlowStatements\bin\Debug\net8.0\ControlFlowStatements.pdb
+C:\Users\anzal\source\repos\ConsoleApp1\ControlFlowStatements\obj\Debug\net8.0\ControlFlowStatements.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\anzal\source\repos\ConsoleApp1\ControlFlowStatements\obj\Debug\net8.0\ControlFlowStatements.AssemblyInfoInputs.cache
+C:\Users\anzal\source\repos\ConsoleApp1\ControlFlowStatements\obj\Debug\net8.0\ControlFlowStatements.AssemblyInfo.cs
+C:\Users\anzal\source\repos\ConsoleApp1\ControlFlowStatements\obj\Debug\net8.0\ControlFlowStatements.csproj.CoreCompileInputs.cache
+C:\Users\anzal\source\repos\ConsoleApp1\ControlFlowStatements\obj\Debug\net8.0\ControlFlowStatements.dll
+C:\Users\anzal\source\repos\ConsoleApp1\ControlFlowStatements\obj\Debug\net8.0\refint\ControlFlowStatements.dll
+C:\Users\anzal\source\repos\ConsoleApp1\ControlFlowStatements\obj\Debug\net8.0\ControlFlowStatements.pdb
+C:\Users\anzal\source\repos\ConsoleApp1\ControlFlowStatements\obj\Debug\net8.0\ControlFlowStatements.genruntimeconfig.cache
+C:\Users\anzal\source\repos\ConsoleApp1\ControlFlowStatements\obj\Debug\net8.0\ref\ControlFlowStatements.dll
